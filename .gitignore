@@ -1,0 +1,13 @@
+__pycache__/
+*.db
+notes.txt
+data.txt
+data.json
+contacts.json
+students.csv
+expense.db
+school.db
+sample.txt
+count.txt
+data.pkl
+demo.zip

@@ -1,0 +1,15 @@
+# Question 002: Print your personal details with a heading.
+
+print("===============================")
+print("         My Details       ")
+print("===============================")
+print("Name: Hemant Budhathoki")
+print("Age: 20")
+print("Address: Ghorahi-2, Nepal")
+print("Phone: 98XXXXXXXX")
+print("Email: your_email@example.com")
+print("Gender: Male")
+print("Nationality: Nepali")
+print("Hobbies: Reading, Coding, Travelling, problem solving, learning")
+print ("College: Ambikeshwari campus, Dang")
+print("Faculty: BITM")
