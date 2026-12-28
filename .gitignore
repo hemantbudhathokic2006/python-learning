@@ -1,13 +1,16 @@
+# Python cache
 __pycache__/
-*.db
-notes.txt
-data.txt
-data.json
-contacts.json
-students.csv
-expense.db
-school.db
-sample.txt
-count.txt
-data.pkl
-demo.zip
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
